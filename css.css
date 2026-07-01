@@ -1,0 +1,517 @@
+*{
+    scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fef9f1;
+  color: #2c2c2c;
+  margin: 0;
+  padding: 0;
+}
+
+.haut-de-page {
+  background-color: #a68b5b; 
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.menu-simple a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu-simple a:hover{
+    color: #4dd4c3;
+}
+
+.zone-image {
+  position: relative;
+  height: 400px;
+}
+
+.zone-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.texte-par-dessus {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fef9f1;
+  text-align: center;
+}
+
+.titre-chic {
+  font-size: 2em;
+  font-family: 'Georgia', serif;
+  margin-bottom: 10px;
+  color: #34c6d9; 
+}
+
+.gros-bouton {
+  background-color: #4dd4c3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 1em;
+}
+
+.partie-bijoux {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f5f2ed;
+}
+
+.rangée-bijoux {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.cadre-brille {
+  width: 200px;
+}
+
+.cadre-brille img {
+  width: 100%;
+  height: 180px;
+  border-radius: 6px;
+  border: 1px solid #a68b5b;
+}
+
+.pied-de-page {
+  background-color: #d1bfa6;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.coin-apropos {
+  background-color: #f5f0e6;
+  color: #4a4a4a;
+  padding: 40px 20px;
+  margin: 50px auto;
+  max-width: 700px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(166, 139, 91, 0.3);
+  font-size: 1.1em;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.pied-de-page {
+  background-color: #a68b5b;
+  color: #fef9f1;
+  padding: 40px 20px 20px;
+  font-size: 0.95em;
+}
+
+.contenu-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.colonne-footer {
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.colonne-footer h4 {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+  color: #fff;
+}
+
+.colonne-footer p,
+.colonne-footer a {
+  color: #fef9f1;
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+.colonne-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.colonne-footer ul li {
+  margin-bottom: 6px;
+}
+
+.colonne-footer a:hover {
+  text-decoration: underline;
+  color: #34c6d9;
+}
+
+.bas-footer {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 0.85em;
+}
+
+/*Bijoux*/
+
+.carte-produit {
+  background-color: #fff;
+  border: 1px solid #a68b5b;
+  border-radius: 8px;
+  padding: 15px;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(166, 139, 91, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.carte-produit:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(166, 139, 91, 0.35);
+}
+
+.carte-produit img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.carte-produit h3 {
+  font-size: 1.2em;
+  margin: 0 0 8px 0;
+  color: #a68b5b;
+}
+
+.carte-produit p {
+  font-size: 0.9em;
+  color: #4a4a4a;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.prix {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #4dd4c3;
+}
+
+.suite{
+  margin-top: 30px;
+}
+
+.btn-ajouter-panier {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #d4af37;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn-ajouter-panier:hover {
+  background-color: #b28e2f;
+}
+
+/* Style pour la page login */
+.login-box {
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(166, 139, 91, 0.3);
+  width: 350px;
+  text-align: center;
+  border: 1px solid #a68b5b;
+  margin: 50px auto;
+  background: white;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #a68b5b;
+}
+
+.login-box input {
+  padding: 10px;
+  border: 1px solid #a68b5b;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.login-box .gros-bouton {
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  width: 100%;
+}
+
+.erreur {
+  margin-bottom: 15px;
+  color: red;
+}
+
+/* Style pour le panier */
+.panier-contenu {
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.panier-ligne {
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #a68b5b;
+  padding: 15px 0;
+  text-align: left;
+  display: flex;
+}
+
+.panier-ligne img {
+  border: 1px solid #a68b5b;
+  border-radius: 6px;
+}
+
+.panier-total {
+  padding: 20px;
+  background: #f5f2ed;
+  border-radius: 8px;
+  text-align: right;
+  margin-top: 30px;
+}
+
+.btn-supprimer {
+  text-decoration: none;
+  font-weight: bold;
+  color: red;
+}
+
+.btn-supprimer:hover {
+  text-decoration: underline;
+}
+
+/* Pagination */
+.pagination {
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  display: flex;
+}
+
+.pagination .gros-bouton {
+  background: #4dd4c3;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+
+.pagination .gros-bouton:hover {
+  background: #34c6d9;
+}
+
+/* Dashboard Admin */
+table {
+  border-collapse: collapse;
+  background: white;
+  width: 100%;
+}
+
+table thead {
+  color: white;
+  background: #a68b5b;
+}
+
+table th {
+  padding: 10px;
+}
+
+table td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+}
+
+table td img {
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+  width: 50px;
+}
+
+.btn-ajout {
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.btn-modifier {
+  padding: 5px 10px;
+  font-size: 12px;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  background: #34c6d9;
+}
+
+.btn-modifier:hover {
+  background: #2ab3c4;
+}
+
+.btn-supprimer {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 12px;
+  color: red;
+}
+
+.btn-supprimer:hover { 
+    text-decoration: underline;
+}
+
+/* Formulaire ajout/modification article */
+.form-article {
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #a68b5b;
+  max-width: 600px;
+}
+
+.form-article label {
+  font-weight: bold;
+  margin-top: 15px;
+  color: #a68b5b;
+  display: block;
+}
+
+.form-article input,
+.form-article textarea {
+  padding: 10px;
+  border: 1px solid #a68b5b;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  margin-top: 5px;
+  width: 100%;
+}
+
+.form-article textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+.form-article .gros-bouton {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* Style pour le panier */
+.panier-contenu {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.panier-ligne {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    border: 1px solid #a68b5b;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 8px rgba(166, 139, 91, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.panier-ligne:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(166, 139, 91, 0.35);
+}
+
+.panier-ligne img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #a68b5b;
+}
+
+.panier-ligne .infos {
+    flex: 1;
+    text-align: left;
+}
+
+.panier-ligne h3 {
+    font-size: 1.2em;
+    margin: 0 0 8px 0;
+    color: #a68b5b;
+}
+
+.panier-ligne .prix {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #4dd4c3;
+}
+
+.panier-total {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #a68b5b;
+    border-radius: 8px;
+    text-align: right;
+    box-shadow: 0 4px 8px rgba(166, 139, 91, 0.2);
+}
+
+.panier-total h3 {
+    color: #a68b5b;
+    font-size: 1.5em;
+}
+
+.btn-supprimer {
+    background: #d4af37;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+}
+
+.btn-supprimer:hover {
+    background: #b28e2f;
+}
